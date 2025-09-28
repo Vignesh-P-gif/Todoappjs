@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="todo.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Task Manager</h2>
+    <div class="form">
+      <input type="text" id="title" placeholder="Enter task title">
+      <select id="importance">
+        <option value="Medium">Medium</option>
+        <option value="High">High</option>
+        <option value="Low">Low</option>
+      </select>
+      <input type="date" id="start">
+      <input type="date" id="end">
+    </div>
+    <button id="addBtn">Add Task</button>
+    <table>
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Start</th>
+          <th>Due</th>
+          <th>Importance</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="taskBody">
+        <tr><td colspan="6">No tasks added yet</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <script src="Script.js"></script>
+</body>
+</html>
